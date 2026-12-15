@@ -21,3 +21,9 @@ describe('livraison express', () => {
     expect(calculerFrais(80, true)).toBe(9.9)
   })
 })
+
+describe('seuil de livraison', () => {
+  it('facture 4,90 € pour un panier de 49,99 €', () => {
+    expect(calculerFrais(49.99)).toBe(4.9)
+  })
+})
